@@ -1,7 +1,7 @@
 #Project Setup
 
 The SearchAndReplaceGenerator project is organized in three NetBeans Java subprojects:
-* MaleRegexTurtle: provides the regular expression tree representation
+* MaleRegexTurtle: provides the search and replace expression trees representation
 * RandomSearchReplaceTurtle: GP search engine
 
 You have to download the projects from the [GitHub project page](https://github.com/MaLeLabTs/SearchAndReplaceGenerator), for example by cloning the GitHub repository on a local folder, with this command:
