@@ -1,6 +1,6 @@
 #Project Setup
 
-The RegexGenerator project is organized in three NetBeans Java subprojects:
+The SearchAndReplaceGenerator project is organized in three NetBeans Java subprojects:
 * MaleRegexTurtle: provides the regular expression tree representation
 * RandomSearchReplaceTurtle: GP search engine
 
