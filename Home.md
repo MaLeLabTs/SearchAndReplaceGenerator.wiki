@@ -1,5 +1,5 @@
 Welcome to the SearchAndReplaceGenerator wiki!
 
 The wiki is organized in the following sections:
-* Project Setup
+* [Project Setup](https://github.com/MaLeLabTs/SearchAndReplaceGenerator/wiki/Project-Setup)
 * GP Search configuration and Run
