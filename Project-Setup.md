@@ -1,6 +1,6 @@
 #Project Setup
 
-The SearchAndReplaceGenerator project is organized in three NetBeans Java subprojects:
+The SearchAndReplaceGenerator project is organized in two NetBeans Java subprojects:
 * MaleRegexTurtle: provides the search and replace expression trees representation
 * RandomSearchReplaceTurtle: GP search engine
 
