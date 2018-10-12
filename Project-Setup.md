@@ -12,5 +12,5 @@ Open the two projects into your NetBeans IDE and perform a Clean and Build of al
 
 Please note that _Clean and Build_ may fail at the first try, in that case please fix, in _Projects properties_ panel, the _Java Platform_ in order to point to your installed one. 
 
-_SearchAndReplaceGenerator_ contains the `dataset` subfolder that includes a small dataset which describes a phone numbers "search and replace" task. The `configurations` subfolder contains one example(demo)-configuration.
+_SearchAndReplaceGenerator_ contains the `dataset` subfolder that includes a small dataset which describes a phone numbers "search and replace" task. The `configurations` subfolder contains one example(demo) configuration.
 
